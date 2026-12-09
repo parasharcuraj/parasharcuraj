@@ -126,7 +126,20 @@ I build **hard, verifiable tasks that show where frontier AI models fail**, and 
 ## 📊 GitHub Activity
 
 <p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parasharcuraj&theme=tokyonight" alt="Profile details"/>
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=parasharcuraj&theme=tokyonight" alt="Most commit language"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=parasharcuraj&theme=tokyonight" alt="Repos per language"/>
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=parasharcuraj&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</p>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote"/>
 </p>
 
 ---
