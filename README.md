@@ -1,86 +1,139 @@
-<h1 align="center">Himanshu Kumar Prashar</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:00C6FF&height=200&section=header&text=Himanshu%20Kumar%20Prashar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Evaluation%20%C2%B7%20LLM%20Benchmarks%20%C2%B7%20Medical%20Imaging&descAlignY=58&descSize=18" alt="header"/>
 
 <p align="center">
-  <b>AI Evaluation Engineer · LLM Benchmark Author · Medical Imaging Researcher</b><br/>
-  Integrated M.Sc. Computer Science, Central University of Rajasthan (2021–2026)
+  <a href="https://github.com/parasharcuraj">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7F5AF0&center=true&vCenter=true&width=600&lines=AI+Evaluation+Engineer;LLM+Benchmark+and+Task+Author;Deep+Learning+%2B+Medical+Imaging+Researcher;Python+%C2%B7+Go+%C2%B7+Rust+%C2%B7+Java+%C2%B7+PyTorch" alt="Typing SVG"/>
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/himanshu-parashar-a7217322a"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://scholar.google.com/citations?user=9js7BiQAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
-  <a href="mailto:hkp2857@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Open%20to-AI%20Evaluation%20%7C%20Research-2ea44f?style=flat-square" alt="Open to work"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/>
+  <a href="https://www.linkedin.com/in/himanshu-parashar-a7217322a"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://scholar.google.com/citations?user=9js7BiQAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
+  <a href="mailto:hkp2857@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=parasharcuraj&style=for-the-badge&color=7F5AF0&label=Profile+views" alt="Profile views"/>
 </p>
 
 ---
 
-### 👋 About me
+## 👋 About me
 
-I build hard, verifiable tasks that show where frontier AI models fail, and I do deep learning research in medical imaging.
+I build **hard, verifiable tasks that show where frontier AI models fail**, and I do **deep learning research in medical imaging**.
 
-- 🔧 **Now:** open to remote AI evaluation, coding benchmark and research roles
-- 🧪 **Recently:** built distributed systems benchmark tasks at G2i (Go, Rust, Java, Erlang) that passed multi round expert review
-- 📦 **Focus:** containerized benchmark tasks with reference solutions, hidden tests and deterministic graders
-- 🩺 **Research:** 3D liver MRI segmentation, oral cancer histopathology, EEG and activity recognition
-
----
-
-### 🩺 Research
-
-| Project | Where | Result |
-|---|---|---|
-| **DCFNet**, dual encoder cross attention network for 3D liver MRI segmentation (M.Sc. thesis) | Central University of Rajasthan | **92.22% Dice** on 318 CirrMRI600+ T2 volumes, +5.71 pp over the best reported baseline |
-| **Oral cancer detection**, DWT-Gabor fusion Swin Transformer on H&E histopathology | NIT Jamshedpur (Jan – Jun 2026) | Leakage free 5 fold image level evaluation on NDB-UFES |
-| **EEG analysis** for autism detection and P300 BCI | IIT Kharagpur (Sep – Nov 2025) | Signal processing and deep learning pipeline |
-| **Human activity recognition**, lightweight CNN-Transformer / BiLSTM-Transformer | IIITDM Kurnool (May – Jul 2025) | **96.64% test accuracy** with subject wise and session wise validation |
-| Fundus image quality assessment, Inception-V3 with Huber loss | Independent | **SRCC 0.9459**, PLCC 0.9575 on 2,246 images |
-| Lung cancer classification on DICOM CT | Published | **98.64% accuracy** on 40,000+ images |
-
-📄 **Publication:** R. R. Choudhary, H. K. Prashar, G. Meena, *Speculation of lung cancer using deep learning sequential and CNN model*. All papers on [Google Scholar](https://scholar.google.com/citations?user=9js7BiQAAAAJ).
+- 🧪 Designing coding, systems and scientific benchmark tasks for AI labs
+- 🔧 Reference solutions, hidden tests, deterministic graders and reproducible Docker / gVisor environments
+- 🩺 Research in 3D MRI segmentation, histopathology, EEG and activity recognition
+- 🎓 Integrated M.Sc. in Computer Science, Central University of Rajasthan
+- 💬 Open to remote AI evaluation, LLM benchmarking and healthcare AI research work
 
 ---
 
-### 📌 Featured Projects
-
-| Project | What it is |
-|---|---|
-| [**histo**](https://github.com/parasharcuraj/histo) | Medical imaging deep learning experiments (segmentation and histopathology) |
-| [**AI-Interview-Assistant**](https://github.com/parasharcuraj/AI-Interview-Assistant) | LLM powered technical interview bot with a candidate scoring dashboard |
-| [**kpa-api**](https://github.com/parasharcuraj/kpa-api) | FastAPI REST API with JWT auth, SQLAlchemy and PostgreSQL |
-| [**signalnest-fuzzable**](https://github.com/parasharcuraj/-signalnest-fuzzable) | Dependency free C++17 telemetry bundle parser with CLI, tests and fuzz targets |
-
----
-
-### 🛠️ Tech Stack
-
-- **Languages:** Python · Go · Rust · Java · C/C++ · Erlang · Ruby · Bash
-- **ML / DL:** PyTorch · TensorFlow · Keras · MONAI · scikit-learn · Vision Transformers · CNNs
-- **Evaluation tooling:** Docker · gVisor · GCP · Pytest · CI/CD · Harbor · JSON / TOML / YAML
-- **Data and imaging:** NumPy · Pandas · SciPy · OpenCV · DICOM · OpenSlide · PyWavelets
-- **Other:** Git · Linux · FastAPI · PostgreSQL · LaTeX
-
----
-
-### 📊 GitHub Stats
+## 🛠️ Tech Stack
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=parasharcuraj&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parasharcuraj&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <img src="https://skillicons.dev/icons?i=python,go,rust,java,cpp,bash,pytorch,tensorflow,sklearn&theme=dark" alt="Languages and ML"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=docker,gcp,linux,git,github,githubactions,fastapi,postgres,latex&theme=dark" alt="Tools"/>
+</p>
+
+---
+
+## 🩺 Research Highlights
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧬 DCFNet · 3D Liver MRI</h3>
+      Dual encoder network with cross attention fusion for liver segmentation on T2 MRI.<br/><br/>
+      <img src="https://img.shields.io/badge/Dice-92.22%25-2ea44f?style=flat-square"/>
+      <img src="https://img.shields.io/badge/PyTorch%20%2B%20MONAI-EE4C2C?style=flat-square"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🦷 Oral Cancer Detection</h3>
+      DWT and Gabor fusion Swin Transformer for H&amp;E histopathology, with leakage free evaluation. NIT Jamshedpur.<br/><br/>
+      <img src="https://img.shields.io/badge/Vision%20Transformer-7F5AF0?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Histopathology-ff69b4?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏃 Human Activity Recognition</h3>
+      Lightweight CNN Transformer validated subject wise and session wise. IIITDM Kurnool.<br/><br/>
+      <img src="https://img.shields.io/badge/Accuracy-96.64%25-2ea44f?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Time%20Series-0db7ed?style=flat-square"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 EEG and BCI</h3>
+      EEG signal analysis for autism detection and P300 brain computer interfaces. IIT Kharagpur.<br/><br/>
+      <img src="https://img.shields.io/badge/Signal%20Processing-f39c12?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Deep%20Learning-7F5AF0?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>👁️ Fundus Image Quality</h3>
+      Inception-V3 with Huber loss for retinal image quality scoring.<br/><br/>
+      <img src="https://img.shields.io/badge/SRCC-0.9459-2ea44f?style=flat-square"/>
+      <img src="https://img.shields.io/badge/PLCC-0.9575-2ea44f?style=flat-square"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🫁 Lung Cancer on CT</h3>
+      CNN classification on DICOM CT scans. Published work.<br/><br/>
+      <img src="https://img.shields.io/badge/Accuracy-98.64%25-2ea44f?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Publication-4285F4?style=flat-square"/>
+    </td>
+  </tr>
+</table>
+
+📄 **Publication:** *Speculation of lung cancer using deep learning sequential and CNN model*. R. R. Choudhary, H. K. Prashar, G. Meena. See all on [Google Scholar](https://scholar.google.com/citations?user=9js7BiQAAAAJ).
+
+---
+
+## 📌 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/parasharcuraj/histo">🔬 histo</a></h3>
+      Deep learning experiments for medical image segmentation and histopathology.<br/><br/>
+      <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/parasharcuraj/AI-Interview-Assistant">🤖 AI-Interview-Assistant</a></h3>
+      LLM powered technical interview bot with chat interviews and a candidate scoring dashboard.<br/><br/>
+      <img src="https://img.shields.io/badge/LLM-7F5AF0?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/parasharcuraj/kpa-api">🔑 kpa-api</a></h3>
+      REST API with JWT authentication, form management and PostgreSQL.<br/><br/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/parasharcuraj/-signalnest-fuzzable">📡 signalnest-fuzzable</a></h3>
+      Dependency free C++17 telemetry bundle parser with CLI, tests and fuzz targets.<br/><br/>
+      <img src="https://img.shields.io/badge/C++17-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Fuzzing-e67e22?style=flat-square"/>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=parasharcuraj&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
 
 ---
 
 <p align="center">
-  💬 Open to AI evaluation, LLM benchmarking and healthcare AI research work. The best way to reach me is <a href="mailto:hkp2857@gmail.com">email</a> or <a href="https://www.linkedin.com/in/himanshu-parashar-a7217322a">LinkedIn</a>.
+  <b>Let's build better evaluations and better healthcare AI together.</b><br/>
+  Reach me by <a href="mailto:hkp2857@gmail.com">email</a> or on <a href="https://www.linkedin.com/in/himanshu-parashar-a7217322a">LinkedIn</a>.
 </p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:7F00FF&height=120&section=footer" alt="footer"/>
