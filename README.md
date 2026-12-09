@@ -49,7 +49,7 @@ I build hard, verifiable tasks that show where frontier AI models fail, and I do
 
 **What I am good at:** task design that resists shortcuts · hidden and fail to pass tests · deterministic verifiers · reproducible Docker / gVisor environments · model failure analysis
 
-📂 Public sample: **[llm-cs-eval-tasks](https://github.com/parasharcuraj/llm-cs-eval-tasks)**, original systems debugging tasks (protocol bugs, binary format reverse engineering, multi layer cascade failures)
+🔒 Client task work is under NDA. I am happy to walk through my task design process, verifiers and failure analysis in an interview.
 
 ---
 
@@ -72,11 +72,10 @@ I build hard, verifiable tasks that show where frontier AI models fail, and I do
 
 | Project | What it is |
 |---|---|
-| [**llm-cs-eval-tasks**](https://github.com/parasharcuraj/llm-cs-eval-tasks) | Systems engineering tasks that expose LLM reasoning failures |
 | [**histo**](https://github.com/parasharcuraj/histo) | Medical imaging deep learning experiments (segmentation and histopathology) |
 | [**AI-Interview-Assistant**](https://github.com/parasharcuraj/AI-Interview-Assistant) | LLM powered technical interview bot with a candidate scoring dashboard |
 | [**kpa-api**](https://github.com/parasharcuraj/kpa-api) | FastAPI REST API with JWT auth, SQLAlchemy and PostgreSQL |
-| [**RailSathiBE-Docker**](https://github.com/parasharcuraj/RailSathiBE-Docker) | Dockerized complaint management backend with Redis and JWT |
+| [**signalnest-fuzzable**](https://github.com/parasharcuraj/-signalnest-fuzzable) | Dependency free C++17 telemetry bundle parser with CLI, tests and fuzz targets |
 
 ---
 
