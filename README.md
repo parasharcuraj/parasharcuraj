@@ -1,112 +1,104 @@
-# Himanshu Kumar Parashar
+<h1 align="center">Himanshu Kumar Prashar</h1>
 
-**Deep Learning Researcher · Medical Image Analysis · Healthcare AI · LLM Evaluator**
+<p align="center">
+  <b>AI Evaluation Engineer · LLM Benchmark Author · Medical Imaging Researcher</b><br/>
+  Integrated M.Sc. Computer Science, Central University of Rajasthan (2021–2026) · Patna, India
+</p>
 
-Integrated M.Sc. Computer Science · Central University of Rajasthan, Ajmer, India *(2021–2026)*
+<p align="center">
+  <a href="https://www.linkedin.com/in/himanshu-parashar-a7217322a"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://scholar.google.com/citations?user=9js7BiQAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
+  <a href="mailto:hkp2857@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Open%20to-AI%20Evaluation%20%7C%20Research-2ea44f?style=flat-square" alt="Open to work"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/>
+</p>
 
 ---
 
-## 🚀 What I Do 
+### 👋 About me
 
-> I build deep learning systems that **detect cancer from tissue slides, segment organs from 3D MRI, and decode brain signals** — with results that beat published state-of-the-art benchmarks. I also design **adversarial CS tasks that expose where frontier LLMs fail**, bridging research and model evaluation.
+I build hard, verifiable tasks that show where frontier AI models fail, and I do deep learning research in medical imaging.
 
-📍 Ajmer, India &nbsp;|&nbsp; 📧 hkp2857@gmail.com &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/himanshu-parashar-a7217222a) &nbsp;|&nbsp; **🎓 Seeking PhD / Research positions**
+- 🔧 **Now:** open to remote AI evaluation, coding benchmark and research roles
+- 🧪 **Recently:** built 18 distributed systems benchmark tasks at G2i (Go, Rust, Java, Erlang) that passed multi round expert review
+- 📦 **In total:** 50+ containerized benchmark tasks with reference solutions, hidden tests and deterministic graders
+- 🩺 **Research:** 3D liver MRI segmentation, oral cancer histopathology, EEG and activity recognition
 
 ---
 
-## Research Experience
+### 🧪 AI Evaluation and Benchmark Work
 
-| Period | Institute | Project |
+| Period | Organization | What I did |
 |---|---|---|
-| Dec 2025 – Present | **National Institute of Technology, Jamshedpur** | Oral Cancer Detection · DWT-Gabor Swin Transformer |
-| Aug – Nov 2025 | **Indian Institute of Technology, Kharagpur** | EEG · Autism Detection · P300 BCI |
-| May – Jul 2025 | **IIITDM Kurnool** | Human Activity Recognition · BiLSTM-Transformer |
+| Nov – Dec 2026 | **G2i** | Hard SWE tasks on open source databases, brokers, caches and storage engines (replication, crash recovery, concurrency). gVisor and Docker grading on GCP |
+| Sep – Nov 2026 | **Deccan AI** | Terminal Bench style long horizon agent tasks across systems, security and ML. Reviewed other contributors' tasks |
+| Oct – Nov 2026 | **Turing** | Scientific benchmark tasks in electrical engineering and physics with strict verifiers |
+| Sep – Oct 2026 | **Tensium** | Long horizon ML tasks on real datasets: data repair, leakage safe forecasting, rollback |
+| May – Aug 2026 | **AfterQuery · Handshake AI · Alignerr · Careerflow** | SWE bench style tasks, repository tasks, RL environments, computer use agent tasks |
+| Dec 2025 – Sep 2026 | **Snorkel AI projects** (via Crossing Hurdles) | 50+ repository level coding tasks in Python, Go, Rust, C/C++, Ruby. Hidden tests, rubrics, oracle runs, quality review |
+
+**What I am good at:** task design that resists shortcuts · hidden and fail to pass tests · deterministic verifiers · reproducible Docker / gVisor environments · model failure analysis
+
+📂 Public sample: **[llm-cs-eval-tasks](https://github.com/parasharcuraj/llm-cs-eval-tasks)**, original systems debugging tasks (protocol bugs, binary format reverse engineering, multi layer cascade failures)
 
 ---
 
-## 🏆 Key Results
+### 🩺 Research
 
-| Model | Task | My Result | Previous SOTA | Improvement |
-|---|---|---|---|---|
-| **DCFNet** (Thesis) | 3D Liver Segmentation · T2-MRI | **92.22% Dice** | 86.51% | **+5.71 pp** |
-| **Inception-V3 + Huber** | Fundus Image Quality (FIQA) | **SRCC 0.9459** | TRIQ, HyperIQA | **Top result** |
-| **BiLSTM-Transformer** | Human Activity Recognition | **95.80% Acc** | BiLSTM baseline | **Best of 6** |
-| **CNN** | Lung Cancer · DICOM CT | **98.64% Acc** | ANN 85.69% | **+12.95 pp** |
-
----
-
-## LLM Benchmarking Work
-
-**[→ llm-cs-eval-tasks](https://github.com/parasharcuraj/llm-cs-eval-tasks)** — 15 real systems engineering tasks that expose LLM reasoning failures
-
-I design and evaluate complex CS debugging tasks as part of active LLM benchmarking work. These tasks cover:
-
-- Protocol bugs requiring RFC-level spec knowledge (DNSSEC, HTTP/2, UART)
-- Systems debugging with no documentation — format must be reverse-engineered from binaries (WAL, eBPF, custom ISA)
-- Multi-layer cascade failures where fixing layer A reveals bugs in B, C, D
-- Custom codecs, embedded linker scripts, distributed tracing pipelines
-
-**Failure patterns I document:** cascade reasoning, spec inference, simultaneous multi-layer repair, byte-identical precision, edge-case semantics
-
-> This work maps directly to: **AI Evaluator · LLM Red Teamer · Benchmark Dataset Creator**
-
----
-
-## 🧠 Active Research
-
-**🦷 Oral Cancer Detection — NIT Jamshedpur** *(Dec 2025 – Present)*
-- Designing a **DWT-Gabor Fusion Swin Transformer** for early-stage OSCC classification from H&E-stained histopathological images
-- Novel **4th-channel input strategy**: fusing multi-level Haar DWT + Gabor filter energy maps → stain-invariant frequency-domain features (cell boundaries, nuclear texture, tissue architecture)
-- Replacing standard ViT patch merging with **DWT-based patch merging** — preserves edge and texture information critical for fine morphological distinction
-- Benchmarking on NDB-UFES dataset (237 images, 3 classes) · correcting data leakage in prior work · 5-fold stratified image-level CV
-
-**🧬 DCFNet: 3D Liver Segmentation — Master's Thesis**
-- **Dual-encoder architecture** with Cross-Attention Fusion Module (CAFM): bidirectional cross-attention + learned per-voxel spatial gating
-- Extended **Coordinate Attention from 2D → 3D** for volumetric medical image analysis
-- Pipeline: PyTorch + MONAI · boundary-aware loss · deep supervision · mixed-precision · single NVIDIA T4 GPU
-- Evaluated on **318 3D MRI volumes** (CirrMRI600+) · 4 baselines · 6-variant ablation study · statistical significance testing
-
----
-
-## 🔭 Research Interests
-
-`Deep Learning` &nbsp; `Medical Image Analysis` &nbsp; `3D Volumetric Segmentation` &nbsp; `Computational Pathology`  
-`Oral Cancer Detection` &nbsp; `Vision Transformers` &nbsp; `Retinal Image Quality Assessment`  
-`EEG / BCI Systems` &nbsp; `Wavelet-Based Feature Extraction` &nbsp; `Healthcare AI` &nbsp; `Time-Series Classification`
-
----
-
-## 🛠️ Technical Stack
-
-**ML / DL Frameworks** &nbsp;→&nbsp; `PyTorch` `TensorFlow` `MONAI` `Keras` `Scikit-learn`  
-**Medical Imaging** &nbsp;→&nbsp; `DICOM` `OpenCV` `OpenSlide` `Stain Normalization` `Patch Extraction` `Image Segmentation`  
-**Signal Processing** &nbsp;→&nbsp; `SciPy` `PyWavelets` `DWT` `Gabor Filters` `Band-pass Filtering` `Artifact Removal`  
-**Languages** &nbsp;→&nbsp; `Python` `C/C++` `Java`  
-**Tools** &nbsp;→&nbsp; `Git` `Docker` `FastAPI` `PostgreSQL` `LaTeX` `Jupyter` `VS Code`
-
----
-
-## 📌 Featured Projects
-
-| Project | What I built | Key metric |
+| Project | Where | Result |
 |---|---|---|
-| [🧬 **DCFNet** – 3D Liver Segmentation](https://github.com/parasharcuraj/histo) | Dual-encoder CNN · Cross-attention fusion · 3D MRI | 92.22% Dice |
-| [🤖 **AI-Interview-Assistant**](https://github.com/parasharcuraj/AI-Interview-Assistant) | LLM-powered technical recruiter · scoring dashboard | End-to-end AI pipeline |
-| [🚂 **RailSathiBE-Docker**](https://github.com/parasharcuraj/RailSathiBE-Docker) | Dockerized complaint system · Redis · JWT | Production-grade backend |
-| [🔑 **kpa-api**](https://github.com/parasharcuraj/kpa-api) | FastAPI · JWT auth · PostgreSQL REST API | Secure, scalable |
+| **DCFNet**, dual encoder cross attention network for 3D liver MRI segmentation (M.Sc. thesis) | Central University of Rajasthan | **92.22% Dice** on 318 CirrMRI600+ T2 volumes, +5.71 pp over the best reported baseline |
+| **Oral cancer detection**, DWT-Gabor fusion Swin Transformer on H&E histopathology | NIT Jamshedpur (Jan – Jun 2026) | Leakage free 5 fold image level evaluation on NDB-UFES |
+| **EEG analysis** for autism detection and P300 BCI | IIT Kharagpur (Sep – Nov 2025) | Signal processing and deep learning pipeline |
+| **Human activity recognition**, lightweight CNN-Transformer / BiLSTM-Transformer | IIITDM Kurnool (May – Jul 2025) | **96.64% test accuracy** with subject wise and session wise validation |
+| Fundus image quality assessment, Inception-V3 with Huber loss | Independent | **SRCC 0.9459**, PLCC 0.9575 on 2,246 images |
+| Lung cancer classification on DICOM CT | Published | **98.64% accuracy** on 40,000+ images |
+
+📄 **Publication:** R. R. Choudhary, H. K. Prashar, G. Meena, *Speculation of lung cancer using deep learning sequential and CNN model*. All papers on [Google Scholar](https://scholar.google.com/citations?user=9js7BiQAAAAJ).
 
 ---
 
-## 📊 GitHub Activity
+### 📌 Featured Projects
 
-![Himanshu's GitHub stats](https://github-readme-stats.vercel.app/api?username=parasharcuraj&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-&nbsp;
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=parasharcuraj&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=parasharcuraj&theme=tokyonight&hide_border=true)
+| Project | What it is |
+|---|---|
+| [**llm-cs-eval-tasks**](https://github.com/parasharcuraj/llm-cs-eval-tasks) | Systems engineering tasks that expose LLM reasoning failures |
+| [**histo**](https://github.com/parasharcuraj/histo) | Medical imaging deep learning experiments (segmentation and histopathology) |
+| [**AI-Interview-Assistant**](https://github.com/parasharcuraj/AI-Interview-Assistant) | LLM powered technical interview bot with a candidate scoring dashboard |
+| [**kpa-api**](https://github.com/parasharcuraj/kpa-api) | FastAPI REST API with JWT auth, SQLAlchemy and PostgreSQL |
+| [**RailSathiBE-Docker**](https://github.com/parasharcuraj/RailSathiBE-Docker) | Dockerized complaint management backend with Redis and JWT |
 
 ---
 
-💬 *I'm actively looking for PhD opportunities and research collaborations in AI-driven healthcare and computational pathology. Let's connect.*
+### 🛠️ Tech Stack
 
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/himanshu-parashar-a7217222a)
+- **Languages:** Python · Go · Rust · Java · C/C++ · Erlang · Ruby · Bash
+- **ML / DL:** PyTorch · TensorFlow · Keras · MONAI · scikit-learn · Vision Transformers · CNNs
+- **Evaluation tooling:** Docker · gVisor · GCP · Pytest · CI/CD · Harbor · JSON / TOML / YAML
+- **Data and imaging:** NumPy · Pandas · SciPy · OpenCV · DICOM · OpenSlide · PyWavelets
+- **Other:** Git · Linux · FastAPI · PostgreSQL · LaTeX
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=parasharcuraj&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parasharcuraj&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</p>
+
+---
+
+<p align="center">
+  💬 Open to AI evaluation, LLM benchmarking and healthcare AI research work. The best way to reach me is <a href="mailto:hkp2857@gmail.com">email</a> or <a href="https://www.linkedin.com/in/himanshu-parashar-a7217322a">LinkedIn</a>.
+</p>
