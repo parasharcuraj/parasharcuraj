@@ -1,8 +1,8 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:00C6FF&height=200&section=header&text=Himanshu%20Kumar%20Prashar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Evaluation%20%C2%B7%20LLM%20Benchmarks%20%C2%B7%20Medical%20Imaging&descAlignY=58&descSize=18" alt="header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,100:24283b&height=160&section=header&text=Himanshu%20Kumar%20Prashar&fontSize=40&fontColor=70a5fd&fontAlignY=42&desc=AI%20Evaluation%20%C2%B7%20LLM%20Benchmarks%20%C2%B7%20Medical%20Imaging&descSize=16&descAlignY=66" alt="header"/>
 
 <p align="center">
   <a href="https://github.com/parasharcuraj">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7F5AF0&center=true&vCenter=true&width=600&lines=AI+Evaluation+Engineer;LLM+Benchmark+and+Task+Author;Deep+Learning+%2B+Medical+Imaging+Researcher;Python+%C2%B7+Go+%C2%B7+Rust+%C2%B7+Java+%C2%B7+PyTorch" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=AI+Evaluation+Engineer;LLM+Benchmark+and+Task+Author;Deep+Learning+%2B+Medical+Imaging+Researcher;Python+%C2%B7+Go+%C2%B7+Rust+%C2%B7+Java+%C2%B7+PyTorch" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -149,4 +149,4 @@ I build **hard, verifiable tasks that show where frontier AI models fail**, and 
   Reach me by <a href="mailto:hkp2857@gmail.com">email</a> or on <a href="https://www.linkedin.com/in/himanshu-parashar-a7217322a">LinkedIn</a>.
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:7F00FF&height=120&section=footer" alt="footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:24283b,100:1a1b27&height=40&section=footer" alt="footer"/>
