@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>AI Evaluation Engineer · LLM Benchmark Author · Medical Imaging Researcher</b><br/>
-  Integrated M.Sc. Computer Science, Central University of Rajasthan (2021–2026) · Patna, India
+  Integrated M.Sc. Computer Science, Central University of Rajasthan (2021–2026)
 </p>
 
 <p align="center">
