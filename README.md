@@ -10,7 +10,6 @@
   <a href="https://www.linkedin.com/in/himanshu-parashar-a7217322a"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://scholar.google.com/citations?user=9js7BiQAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
   <a href="mailto:hkp2857@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=parasharcuraj&style=for-the-badge&color=7F5AF0&label=Profile+views" alt="Profile views"/>
 </p>
 
 ---
