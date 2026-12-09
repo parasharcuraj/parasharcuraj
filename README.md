@@ -30,8 +30,8 @@
 I build hard, verifiable tasks that show where frontier AI models fail, and I do deep learning research in medical imaging.
 
 - 🔧 **Now:** open to remote AI evaluation, coding benchmark and research roles
-- 🧪 **Recently:** built 18 distributed systems benchmark tasks at G2i (Go, Rust, Java, Erlang) that passed multi round expert review
-- 📦 **In total:** 50+ containerized benchmark tasks with reference solutions, hidden tests and deterministic graders
+- 🧪 **Recently:** built distributed systems benchmark tasks at G2i (Go, Rust, Java, Erlang) that passed multi round expert review
+- 📦 **Focus:** containerized benchmark tasks with reference solutions, hidden tests and deterministic graders
 - 🩺 **Research:** 3D liver MRI segmentation, oral cancer histopathology, EEG and activity recognition
 
 ---
