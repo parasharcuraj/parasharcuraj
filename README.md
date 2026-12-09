@@ -93,9 +93,9 @@ I build **hard, verifiable tasks that show where frontier AI models fail**, and 
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/parasharcuraj/histo">🔬 histo</a></h3>
-      Deep learning experiments for medical image segmentation and histopathology.<br/><br/>
+      BLAST enhanced tissue segmentation for oral cancer histopathology, comparing 7 architectures.<br/><br/>
       <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
-      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/parasharcuraj/AI-Interview-Assistant">🤖 AI-Interview-Assistant</a></h3>
@@ -112,10 +112,10 @@ I build **hard, verifiable tasks that show where frontier AI models fail**, and 
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/parasharcuraj/-signalnest-fuzzable">📡 signalnest-fuzzable</a></h3>
-      Dependency free C++17 telemetry bundle parser with CLI, tests and fuzz targets.<br/><br/>
-      <img src="https://img.shields.io/badge/C++17-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Fuzzing-e67e22?style=flat-square"/>
+      <h3><a href="https://github.com/parasharcuraj/Govjob">🏛️ Govjob</a></h3>
+      Government job portal built as a TypeScript monorepo with the Turbo build system.<br/><br/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Turborepo-EF4444?style=flat-square&logo=turborepo&logoColor=white"/>
     </td>
   </tr>
 </table>
