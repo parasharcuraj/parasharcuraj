@@ -36,23 +36,6 @@ I build hard, verifiable tasks that show where frontier AI models fail, and I do
 
 ---
 
-### 🧪 AI Evaluation and Benchmark Work
-
-| Period | Organization | What I did |
-|---|---|---|
-| Nov – Dec 2026 | **G2i** | Hard SWE tasks on open source databases, brokers, caches and storage engines (replication, crash recovery, concurrency). gVisor and Docker grading on GCP |
-| Sep – Nov 2026 | **Deccan AI** | Terminal Bench style long horizon agent tasks across systems, security and ML. Reviewed other contributors' tasks |
-| Oct – Nov 2026 | **Turing** | Scientific benchmark tasks in electrical engineering and physics with strict verifiers |
-| Sep – Oct 2026 | **Tensium** | Long horizon ML tasks on real datasets: data repair, leakage safe forecasting, rollback |
-| May – Aug 2026 | **AfterQuery · Handshake AI · Alignerr · Careerflow** | SWE bench style tasks, repository tasks, RL environments, computer use agent tasks |
-| Dec 2025 – Sep 2026 | **Snorkel AI projects** (via Crossing Hurdles) | 50+ repository level coding tasks in Python, Go, Rust, C/C++, Ruby. Hidden tests, rubrics, oracle runs, quality review |
-
-**What I am good at:** task design that resists shortcuts · hidden and fail to pass tests · deterministic verifiers · reproducible Docker / gVisor environments · model failure analysis
-
-🔒 Client task work is under NDA. I am happy to walk through my task design process, verifiers and failure analysis in an interview.
-
----
-
 ### 🩺 Research
 
 | Project | Where | Result |
